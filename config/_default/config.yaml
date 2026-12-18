@@ -1,6 +1,4 @@
-theme:
-  - ctrl-academie
-  - osuny
+theme: ctrl-academie-theme
 _merge: deep
 params:
   summary:
